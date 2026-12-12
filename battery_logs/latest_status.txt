@@ -1,4 +1,4 @@
-=== BATTERY REPORT (SIMULATED) - 2026-12-11 13:03:35 ===
-Kapasitas: 95% (simulasi)
+=== BATTERY REPORT (SIMULATED) - 2026-12-12 13:12:09 ===
+Kapasitas: 3% (simulasi)
 Status: Discharging
 Catatan: Sistem tidak memiliki baterai fisik
