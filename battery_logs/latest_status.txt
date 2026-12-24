@@ -1,4 +1,4 @@
-=== BATTERY REPORT (SIMULATED) - 2026-12-23 04:18:26 ===
-Kapasitas: 32% (simulasi)
+=== BATTERY REPORT (SIMULATED) - 2026-12-24 04:25:49 ===
+Kapasitas: 18% (simulasi)
 Status: Charging
 Catatan: Sistem tidak memiliki baterai fisik
